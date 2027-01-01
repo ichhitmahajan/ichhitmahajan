@@ -1,7 +1,7 @@
 <p><a href="https://growthdominion.net">
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ichhitmahajan/ichhitmahajan/main/assets/banner-mobile.svg">
-  <img width="100%" alt="Ichhit Mahajan. I turn what founders know into a brand people recognise. Intention beats randomness." src="https://raw.githubusercontent.com/ichhitmahajan/ichhitmahajan/main/assets/banner.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ichhitmahajan/ichhitmahajan/main/assets/banner-mobile.svg?v=2">
+  <img width="100%" alt="Ichhit Mahajan. I turn what founders know into a brand people recognise. Intention beats randomness." src="https://raw.githubusercontent.com/ichhitmahajan/ichhitmahajan/main/assets/banner.svg?v=2">
 </picture>
 </a></p>
 
